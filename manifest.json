@@ -1,0 +1,8 @@
+{
+  "name": "Fruit Tap",
+  "short_name": "FruitTap",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffe9c6",
+  "icons": []
+}
